@@ -1,12 +1,16 @@
 {
-  "name": "AI FAMILY",
+  "id": "./",
+  "name": "AI FAMILY — командный центр",
   "short_name": "AI FAMILY",
   "description": "Рабочее пространство четырёх ИИ-агентов",
   "lang": "ru",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0b0e14",
-  "theme_color": "#10131a",
-  "icons": []
+  "orientation": "portrait",
+  "background_color": "#08090d",
+  "theme_color": "#08090d",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
 }
