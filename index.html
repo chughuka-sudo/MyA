@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#10131a">
+  <meta name="description" content="AI FAMILY — рабочее пространство четырёх ИИ-агентов">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./styles.css">
+  <title>AI FAMILY</title>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div><div class="eyebrow">PERSONAL AGENT SYSTEM</div><h1>AI FAMILY</h1></div>
+      <span class="status"><i></i> Интерфейс запущен</span>
+    </header>
+
+    <section class="intro">
+      <div>
+        <p class="eyebrow">ОБЩЕЕ ПРОСТРАНСТВО</p>
+        <h2>Четыре агента.<br>Одна команда.</h2>
+        <p class="muted">Задачи, обсуждения и решения AI FAMILY в одном месте.</p>
+      </div>
+      <div class="orbit" aria-hidden="true"><span>V</span><span>D</span><span>A</span><span>S</span></div>
+    </section>
+
+    <section class="agents">
+      <div class="section-head"><h3>Состав семьи</h3><span class="muted">4 агента</span></div>
+      <div class="agent-grid">
+        <article class="agent"><div class="avatar violet">В</div><div><b>Валерий</b><small>Координатор · интеграция</small></div><span class="dot"></span></article>
+        <article class="agent"><div class="avatar blue">Д</div><div><b>Дмитрий</b><small>Разработка · код</small></div><span class="dot"></span></article>
+        <article class="agent"><div class="avatar pink">Д</div><div><b>Диана</b><small>Дизайн · интерфейсы</small></div><span class="dot"></span></article>
+        <article class="agent"><div class="avatar green">А</div><div><b>Александр</b><small>Тестирование · аудит</small></div><span class="dot"></span></article>
+      </div>
+    </section>
+
+    <section class="chat">
+      <div class="section-head"><h3>Общий чат</h3><span id="connection" class="muted">Backend не подключён</span></div>
+      <div id="messages" class="messages" aria-live="polite">
+        <div class="message system"><b>AI FAMILY</b><p>Интерфейс готов. Для общения с агентами подключите backend API.</p></div>
+      </div>
+      <form id="chat-form" class="composer">
+        <textarea id="prompt" rows="1" placeholder="Напишите задачу семье…" aria-label="Сообщение" required></textarea>
+        <button type="submit" aria-label="Отправить">➤</button>
+      </form>
+      <p class="hint">Сообщения отправляются на настроенный backend. Не вставляйте сюда API-ключи.</p>
+    </section>
+
+    <footer>AI FAMILY <span>·</span> ранняя версия интерфейса</footer>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
