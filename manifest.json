@@ -1,0 +1,12 @@
+{
+  "name": "AI FAMILY",
+  "short_name": "AI FAMILY",
+  "description": "Рабочее пространство четырёх ИИ-агентов",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0e14",
+  "theme_color": "#10131a",
+  "icons": []
+}
