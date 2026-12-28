@@ -1,58 +1,72 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#08090d">
-  <meta name="description" content="AI FAMILY — командный центр четырёх ИИ-агентов">
-  <link rel="manifest" href="./manifest.json">
-  <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="./icon.svg">
-  <link rel="stylesheet" href="./styles.css">
-  <title>AI FAMILY — командный центр</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0d11"><meta name="description" content="AI FAMILY — рабочее пространство команды ИИ-агентов">
+<link rel="manifest" href="./manifest.json"><link rel="icon" href="./icon.svg" type="image/svg+xml"><link rel="stylesheet" href="./styles.css">
+<title>AI FAMILY</title>
 </head>
 <body>
-  <div class="shell">
-    <header class="topbar">
-      <button class="menu-button" aria-label="Открыть меню">☰</button>
-      <a class="brand" href="./"><span class="brand-mark">AF</span><span><b>AI FAMILY</b><small>КОМАНДНЫЙ ЦЕНТР</small></span></a>
-      <div class="top-actions"><span class="system-state"><i></i> Интерфейс активен</span><button class="icon-button" aria-label="Настройки">⋮</button></div>
-    </header>
-
-    <main class="main">
-      <section class="welcome">
-        <div><div class="eyebrow">ОБЩЕЕ ПРОСТРАНСТВО / ГЛАВНАЯ</div><h1>Рабочая область<br><em>AI FAMILY</em></h1><p>Четыре агента. Общая память. Совместная работа над задачами.</p></div>
-        <div class="welcome-side"><span class="live-ring"></span><b>Система готова</b><small>Ожидает подключения backend</small></div>
-      </section>
-
-      <section class="section">
-        <div class="section-title"><div><span class="eyebrow">КОМАНДА</span><h2>Состав семьи</h2></div><span class="count">04 / 04 агента</span></div>
-        <div class="agents">
-          <article class="agent agent-v"><div class="agent-top"><span class="avatar">В</span><span class="agent-state"><i></i> Координатор</span></div><h3>Валерий</h3><p>Координация и интеграция</p><div class="agent-bottom"><span>Главный агент</span><span class="agent-code">VAL-01</span></div></article>
-          <article class="agent agent-d"><div class="agent-top"><span class="avatar">Д</span><span class="agent-state idle"><i></i> Разработка</span></div><h3>Дмитрий</h3><p>Код, архитектура и реализация</p><div class="agent-bottom"><span>Инженер</span><span class="agent-code">DMI-02</span></div></article>
-          <article class="agent agent-p"><div class="agent-top"><span class="avatar">Д</span><span class="agent-state idle"><i></i> Дизайн</span></div><h3>Диана</h3><p>UI, UX и визуальная система</p><div class="agent-bottom"><span>Дизайнер</span><span class="agent-code">DIA-03</span></div></article>
-          <article class="agent agent-a"><div class="agent-top"><span class="avatar">А</span><span class="agent-state idle"><i></i> Проверка</span></div><h3>Александр</h3><p>Тестирование и аудит качества</p><div class="agent-bottom"><span>QA-инженер</span><span class="agent-code">ALE-04</span></div></article>
-        </div>
-      </section>
-
-      <section class="section work-section">
-        <div class="section-title"><div><span class="eyebrow">МОНИТОРИНГ</span><h2>Рабочий процесс</h2></div><span class="count">СЕЙЧАС</span></div>
-        <div class="work-grid">
-          <details class="status-card" open><summary><span class="status-icon cyan">⌘</span><span><b>Текущая задача</b><small>Состояние проекта</small></span><span class="pill waiting">Ожидание</span></summary><div class="card-content"><h3>Подключение AI FAMILY</h3><p>Интерфейс опубликован. Следующий этап — серверная часть и подключение моделей.</p><div class="progress"><span style="width:25%"></span></div><div class="progress-label"><span>Подготовка интерфейса</span><b>25%</b></div></div></details>
-          <details class="status-card"><summary><span class="status-icon green">✓</span><span><b>Проверки</b><small>Контроль качества</small></span><span class="pill muted-pill">Не запускались</span></summary><div class="card-content"><p>Автоматические тесты пока не настроены. После появления backend здесь будут отображаться результаты проверок.</p></div></details>
-          <details class="status-card"><summary><span class="status-icon purple">↗</span><span><b>Изменения кода</b><small>GitHub · репозиторий MyA</small></span><span class="pill success">Синхронизация</span></summary><div class="card-content"><p>Исходники интерфейса находятся в GitHub. Изменения агентов в дальнейшем должны проходить через отдельную ветку и Pull Request.</p><a href="https://github.com/chughuka-sudo/MyA" target="_blank" rel="noopener">Открыть репозиторий ↗</a></div></details>
-        </div>
-      </section>
-
-      <section class="section chat-section">
-        <div class="section-title"><div><span class="eyebrow">ОБЩЕНИЕ</span><h2>Общий чат</h2></div><span id="connection" class="pill waiting">Backend не подключён</span></div>
-        <div id="messages" class="messages" aria-live="polite"><div class="message system"><span class="message-label">AI FAMILY / SYSTEM</span><p>Интерфейс работает. Чтобы агенты могли отвечать, нужна серверная часть. Сейчас сообщения не отправляются моделям.</p></div></div>
-        <form id="chat-form" class="composer"><button type="button" class="attach" aria-label="Вложения" title="Вложения пока недоступны">＋</button><textarea id="prompt" rows="1" placeholder="Поставьте задачу семье…" aria-label="Сообщение" required></textarea><button type="submit" class="send" aria-label="Отправить">↑</button></form>
-        <div class="chat-foot"><span>AI FAMILY · ЛОКАЛЬНЫЙ ИНТЕРФЕЙС</span><span>Не вставляйте API-ключи в чат</span></div>
-      </section>
-      <footer><span>AI FAMILY</span><span>BUILD 0.2 · WEB APP</span></footer>
-    </main>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+  <a class="logo" href="./"><span class="logo-symbol">A<span>F</span></span><span class="logo-name">AI FAMILY<small>AGENT WORKSPACE</small></span></a>
+  <div class="workspace-switch"><span class="workspace-dot"></span><span><b>Основное пространство</b><small>Личная команда</small></span><span class="chevron">⌄</span></div>
+  <div class="nav-caption">РАБОЧЕЕ ПРОСТРАНСТВО</div>
+  <nav class="navigation" aria-label="Основная навигация">
+    <button class="nav-item active" data-view="overview"><span class="nav-icon">◫</span>Обзор</button>
+    <button class="nav-item" data-view="agents"><span class="nav-icon">♙</span>Агенты<span class="nav-count">4</span></button>
+    <button class="nav-item" data-view="tasks"><span class="nav-icon">☷</span>Задачи</button>
+    <button class="nav-item" data-view="chat"><span class="nav-icon">◌</span>Общий чат</button>
+    <button class="nav-item" data-view="memory"><span class="nav-icon">▤</span>Память и журнал</button>
+  </nav>
+  <div class="sidebar-bottom">
+    <div class="backend-box"><span class="backend-indicator"></span><span><b>Backend не подключён</b><small>Интерфейс работает локально</small></span></div>
+    <button class="nav-item" data-view="settings"><span class="nav-icon">⚙</span>Настройки</button>
+    <div class="profile"><div class="profile-avatar">U</div><span><b>Владелец</b><small>Администратор</small></span><span class="profile-more">···</span></div>
   </div>
-  <script src="./app.js"></script>
-</body>
-</html>
+</aside>
+<div class="mobile-scrim" id="scrim"></div>
+<div class="workspace">
+<header class="topbar"><button class="mobile-menu" id="menu" aria-label="Меню">☰</button><div class="breadcrumbs"><span>AI FAMILY</span><i>/</i><b id="crumb">Обзор</b></div><div class="topbar-right"><span class="system-label"><i></i> Локальный режим</span><button class="top-icon" aria-label="Уведомления">♧</button><div class="mini-avatar">U</div></div></header>
+<main class="content">
+<section class="view active-view" id="view-overview">
+  <div class="page-heading"><div><div class="overline">ПОНЕДЕЛЬНИК · РАБОЧЕЕ ПРОСТРАНСТВО</div><h1>Обзор системы</h1><p>Состояние команды и последние события в одном месте.</p></div><button class="primary-button" data-goto="chat"><span>＋</span> Новая задача</button></div>
+  <div class="metric-grid">
+    <div class="metric"><div class="metric-head"><span>АГЕНТЫ</span><span class="metric-glyph">♙</span></div><div class="metric-value">04 <small>/ 04</small></div><div class="metric-foot">Состав команды задан</div></div>
+    <div class="metric"><div class="metric-head"><span>АКТИВНЫЕ ЗАДАЧИ</span><span class="metric-glyph">▤</span></div><div class="metric-value">—</div><div class="metric-foot">Backend пока не подключён</div></div>
+    <div class="metric"><div class="metric-head"><span>СОСТОЯНИЕ API</span><span class="metric-glyph">⌁</span></div><div class="metric-value api-value">OFFLINE</div><div class="metric-foot"><span class="state-dot"></span> Нет соединения с сервером</div></div>
+  </div>
+  <div class="dashboard-grid">
+    <section class="panel team-panel"><div class="panel-heading"><div><span class="overline">КОМАНДА</span><h2>Участники</h2></div><button class="text-button" data-goto="agents">Все агенты <span>→</span></button></div>
+      <div class="team-list">
+        <button class="team-row" data-agent="valery"><span class="agent-avatar av-valery">В</span><span class="team-person"><b>Валерий</b><small>Координатор · интеграция</small></span><span class="agent-status"><i></i> Ожидание</span><span class="row-arrow">↗</span></button>
+        <button class="team-row" data-agent="dmitry"><span class="agent-avatar av-dmitry">Д</span><span class="team-person"><b>Дмитрий</b><small>Разработка · архитектура</small></span><span class="agent-status idle"><i></i> Ожидание</span><span class="row-arrow">↗</span></button>
+        <button class="team-row" data-agent="diana"><span class="agent-avatar av-diana">Д</span><span class="team-person"><b>Диана</b><small>Дизайн · интерфейсы</small></span><span class="agent-status idle"><i></i> Ожидание</span><span class="row-arrow">↗</span></button>
+        <button class="team-row" data-agent="alex"><span class="agent-avatar av-alex">А</span><span class="team-person"><b>Александр</b><small>Тестирование · аудит</small></span><span class="agent-status idle"><i></i> Ожидание</span><span class="row-arrow">↗</span></button>
+      </div>
+    </section>
+    <section class="panel activity-panel"><div class="panel-heading"><div><span class="overline">СИСТЕМНЫЙ ЖУРНАЛ</span><h2>Последние события</h2></div><span class="quiet-tag">LIVE FEED OFF</span></div>
+      <div class="activity-empty"><div class="empty-mark">⌁</div><b>Событий пока нет</b><p>Когда backend будет подключён, здесь появятся действия агентов, изменения задач и системные события.</p></div>
+    </section>
+    <section class="panel task-panel"><div class="panel-heading"><div><span class="overline">РАБОЧАЯ ОБЛАСТЬ</span><h2>Текущая задача</h2></div><span class="status-tag">НЕ ЗАПУЩЕНА</span></div><div class="task-empty"><span class="task-icon">▧</span><div><b>Нет активной задачи</b><p>Создай задачу через общий чат, когда серверная часть будет готова.</p></div></div></section>
+    <section class="panel system-panel"><div class="panel-heading"><div><span class="overline">ИНФРАСТРУКТУРА</span><h2>Компоненты</h2></div></div><div class="component-list"><div><span>Web-интерфейс</span><b class="component-ok">РАБОТАЕТ</b></div><div><span>GitHub Pages</span><b class="component-ok">ОПУБЛИКОВАН</b></div><div><span>Agent backend</span><b class="component-off">НЕ ПОДКЛЮЧЁН</b></div><div><span>Общая память</span><b class="component-off">НЕ ДОСТУПНА</b></div></div></section>
+  </div>
+</section>
+<section class="view" id="view-agents">
+  <div class="page-heading"><div><div class="overline">СОСТАВ КОМАНДЫ</div><h1>Агенты</h1><p>Четыре участника AI FAMILY и их стартовые направления.</p></div><span class="view-counter">04 УЧАСТНИКА</span></div>
+  <div class="agent-detail-grid">
+    <article class="agent-detail"><div class="agent-detail-head"><span class="agent-avatar large av-valery">В</span><span class="agent-status"><i></i> Ожидание</span></div><h2>Валерий</h2><div class="role">Координатор и интегратор</div><p>Принимает задачи, распределяет работу, разрешает разногласия и собирает общий результат.</p><div class="detail-meta"><span>VAL-01</span><span>ГЛАВНЫЙ АГЕНТ</span></div></article>
+    <article class="agent-detail"><div class="agent-detail-head"><span class="agent-avatar large av-dmitry">Д</span><span class="agent-status idle"><i></i> Ожидание</span></div><h2>Дмитрий</h2><div class="role">Разработка и архитектура</div><p>Проектирует техническую часть, пишет код, исправляет ошибки и взаимодействует с командой.</p><div class="detail-meta"><span>DMI-02</span><span>ИНЖЕНЕР</span></div></article>
+    <article class="agent-detail"><div class="agent-detail-head"><span class="agent-avatar large av-diana">Д</span><span class="agent-status idle"><i></i> Ожидание</span></div><h2>Диана</h2><div class="role">Дизайн и интерфейсы</div><p>Отвечает за визуальную систему, UX, прототипы и качество взаимодействия с приложением.</p><div class="detail-meta"><span>DIA-03</span><span>ДИЗАЙНЕР</span></div></article>
+    <article class="agent-detail"><div class="agent-detail-head"><span class="agent-avatar large av-alex">А</span><span class="agent-status idle"><i></i> Ожидание</span></div><h2>Александр</h2><div class="role">Тестирование и аудит</div><p>Проверяет результаты, ищет дефекты, оценивает безопасность и предлагает исправления.</p><div class="detail-meta"><span>ALE-04</span><span>QA</span></div></article>
+  </div>
+</section>
+<section class="view" id="view-tasks"><div class="page-heading"><div><div class="overline">ПЛАНИРОВАНИЕ</div><h1>Задачи</h1><p>Назначение, ход выполнения и приёмка работы команды.</p></div></div><div class="panel empty-page"><div class="empty-mark">☷</div><h2>Диспетчер задач ещё не подключён</h2><p>После запуска backend здесь появятся очередь задач, ответственные агенты, этапы работы, замечания QA и история изменений.</p></div></section>
+<section class="view" id="view-chat"><div class="page-heading"><div><div class="overline">ОБЩЕНИЕ КОМАНДЫ</div><h1>Общий чат</h1><p>Единое пространство для постановки задач и обсуждений.</p></div><span id="connection" class="status-tag">BACKEND OFFLINE</span></div><div class="chat-layout"><div class="panel chat-main"><div class="chat-toolbar"><span class="channel-dot"></span><b># общий-чат</b><span class="chat-toolbar-note">4 участника</span></div><div id="messages" class="messages"><div class="chat-notice"><span class="notice-icon">i</span><div><b>Серверная часть не подключена</b><p>Это интерфейс чата. Сообщения пока не передаются агентам и не сохраняются на сервере.</p></div></div></div><form id="chat-form" class="composer"><textarea id="prompt" rows="1" placeholder="Напишите сообщение или поставьте задачу…" required></textarea><button class="send-button" type="submit" aria-label="Отправить">↑</button></form><div class="composer-hint">Enter — отправить · API-ключи сюда не вставлять</div></div><aside class="panel chat-aside"><span class="overline">УЧАСТНИКИ</span><h3>Команда</h3><div class="chat-member"><span class="agent-avatar small av-valery">В</span><span><b>Валерий</b><small>Координатор</small></span></div><div class="chat-member"><span class="agent-avatar small av-dmitry">Д</span><span><b>Дмитрий</b><small>Разработка</small></span></div><div class="chat-member"><span class="agent-avatar small av-diana">Д</span><span><b>Диана</b><small>Дизайн</small></span></div><div class="chat-member"><span class="agent-avatar small av-alex">А</span><span><b>Александр</b><small>QA</small></span></div></aside></div></section>
+<section class="view" id="view-memory"><div class="page-heading"><div><div class="overline">КОНТЕКСТ И ПРОЗРАЧНОСТЬ</div><h1>Память и журнал</h1><p>Общая память, личный контекст агентов и неизменяемая история событий.</p></div></div><div class="memory-grid"><div class="panel"><span class="overline">ОБЩАЯ ПАМЯТЬ</span><h2>Хранилище не подключено</h2><p>Память будет доступна после настройки backend и базы данных.</p></div><div class="panel"><span class="overline">ЖУРНАЛ СОБЫТИЙ</span><h2>История пока пуста</h2><p>События будут записываться отдельно, без перезаписи предыдущих записей.</p></div></div></section>
+<section class="view" id="view-settings"><div class="page-heading"><div><div class="overline">КОНФИГУРАЦИЯ</div><h1>Настройки</h1><p>Параметры пространства и подключения.</p></div></div><div class="panel settings-panel"><div class="setting-row"><div><b>GitHub репозиторий</b><small>Исходный код интерфейса AI FAMILY</small></div><a href="https://github.com/chughuka-sudo/MyA" target="_blank" rel="noopener">chughuka-sudo / MyA ↗</a></div><div class="setting-row"><div><b>Сервер API</b><small>Адрес backend будет задан при развёртывании.</small></div><span class="status-tag">НЕ ЗАДАН</span></div><div class="setting-row"><div><b>Безопасность</b><small>Секреты и ключи моделей должны храниться только на сервере.</small></div><span class="component-ok">SERVER ONLY</span></div></div></section>
+</main>
+</div>
+</div>
+<script src="./app.js"></script>
+</body></html>
